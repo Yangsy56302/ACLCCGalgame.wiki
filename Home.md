@@ -5,4 +5,7 @@ Wikis provide a place in your repository to lay out the roadmap of your project,
 - [[剧情大纲]]
 - ~~[[世界观设定]]~~
 - [[角色列表]]
+  - [[角色列表#Grafrustix]]
+  - [[角色列表#Yangsy]]
+  - [[角色列表#占位符]]
 - [[关于]]
