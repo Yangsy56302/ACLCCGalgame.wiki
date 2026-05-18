@@ -6,6 +6,6 @@ Wikis provide a place in your repository to lay out the roadmap of your project,
 - ~~[[世界观设定]]~~
 - [[角色列表]]
   - [Grafrustix](角色列表#Grafrustix)
-  - [Yangsy](角色列表#Yangsy)
+  - [Yangsy56302](角色列表#Yangsy56302)
   - [ms_win_and_mc](角色列表#ms_win_and_mc)
 - [[关于]]
