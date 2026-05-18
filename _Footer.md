@@ -8,6 +8,6 @@
  </tr>
  <tr>
    <th>角色</th>
-   <td>Grafrustix · Yangsy · 占位符</td>
+   <td>Grafrustix · Yangsy · ms_win_and_mc</td>
  </tr>
 </table>
