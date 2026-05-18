@@ -5,3 +5,4 @@ Wikis provide a place in your repository to lay out the roadmap of your project,
 - [[剧情大纲]]
 - ~~[[世界观设定]]~~
 - [[角色列表]]
+- [[关于]]
