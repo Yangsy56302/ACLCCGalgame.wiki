@@ -8,6 +8,6 @@
  </tr>
  <tr>
    <th>角色</th>
-   <td><a href="角色列表#Grafrustix">Grafrustix</a> · Yangsy56302 · ms_win_and_mc · 莫邪Morin</td>
+   <td><a href="角色列表#Grafrustix">Grafrustix</a> · Yangsy56302 · ms_win_and_mc · 莫邪Morin · 终究是摆了</td>
  </tr>
 </table>
