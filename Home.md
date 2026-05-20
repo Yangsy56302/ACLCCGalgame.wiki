@@ -11,5 +11,5 @@ Wikis provide a place in your repository to lay out the roadmap of your project,
   - [莫邪Morin](角色列表#莫邪Morin)
   - [终究是摆了](角色列表#终究是摆了)
 - [[支线剧情]]
-  - [一种获取手机的方式 by myworldzycpc](支线剧情#支线剧情：一种获取手机的方式)
+  - [一种获取手机的方式 by myworldzycpc](支线剧情#支线剧情一种获取手机的方式)
 - [[关于]]
