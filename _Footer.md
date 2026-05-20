@@ -16,4 +16,8 @@
       <a href="角色列表#终究是摆了">终究是摆了</a>
     </td>
   </tr>
+  <tr>
+    <th>支线剧情</th>
+    <td><a href="支线剧情#支线剧情一种获取手机的方式" title="by myworldzycpc">一种获取手机的方式</a></td>
+  </tr>
 </table>
