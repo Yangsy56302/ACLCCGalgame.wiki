@@ -12,4 +12,5 @@ Wikis provide a place in your repository to lay out the roadmap of your project,
   - [终究是摆了](角色列表#终究是摆了)
 - [[支线剧情]]
   - [一种获取手机的方式](支线剧情#支线剧情一种获取手机的方式)
+  - [gra给主角教物理](支线剧情#支线剧情gra给主角教物理)
 - [[关于]]
