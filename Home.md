@@ -3,7 +3,7 @@ Welcome to the ACLCCGalgame wiki!
 Wikis provide a place in your repository to lay out the roadmap of your project, show the current status, and document software better, together.
 
 - [[剧情大纲]]
-- [[世界观设定]]
+- [[世界观设定]] 
 - [[角色列表]]
   - [Grafrustix](角色列表#Grafrustix)
   - [Yangsy56302](角色列表#Yangsy56302)
