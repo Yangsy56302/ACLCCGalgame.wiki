@@ -5,27 +5,6 @@
 		{"id":"1bf3d9fe33385256","type":"group","x":1580,"y":80,"width":180,"height":180,"label":"创作者"},
 		{"id":"db2f3fc6e6d84024","type":"group","x":1580,"y":-180,"width":180,"height":180,"label":"普通成员"},
 		{
-			"id":"9cb45432a8e7c19c",
-			"type":"text",
-			"text":"开始",
-			"styleAttributes":{"shape":"pill","textAlign":"center"},
-			"x":20,
-			"y":-10,
-			"width":80,
-			"height":60,
-			"color":"3"
-		},
-		{
-			"id":"23f1cb4af9584781",
-			"type":"text",
-			"text":"熟悉群内环境",
-			"styleAttributes":{},
-			"x":60,
-			"y":222,
-			"width":150,
-			"height":60
-		},
-		{
 			"id":"3ac04f50a5e23adc",
 			"type":"text",
 			"text":"开始",
@@ -57,16 +36,6 @@
 			"height":60
 		},
 		{
-			"id":"ea8ab39ce1934c48",
-			"type":"text",
-			"text":"摆了线",
-			"styleAttributes":{},
-			"x":1580,
-			"y":280,
-			"width":180,
-			"height":60
-		},
-		{
 			"id":"b114a89775497513",
 			"type":"text",
 			"text":"**Yangsy** 也就是说要把攻略线拆成作者线和普通线的后续分支而不是平行时空",
@@ -75,6 +44,78 @@
 			"y":-10,
 			"width":260,
 			"height":90
+		},
+		{
+			"id":"5ba00e0d0dbb6673",
+			"type":"text",
+			"text":"一场战斗",
+			"styleAttributes":{},
+			"x":-110,
+			"y":392,
+			"width":130,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"0bdd3fc66f248ddd",
+			"type":"text",
+			"text":"**Grafrustix** byd瘾上来了\n",
+			"styleAttributes":{"border":"invisible"},
+			"x":-110,
+			"y":452,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"c5232e4603666417",
+			"type":"text",
+			"text":"**Yangsy** 最终结局和二周目meta线就到时候再说了，这都不是现在的首要事项（",
+			"styleAttributes":{"border":"invisible"},
+			"x":-110,
+			"y":512,
+			"width":260,
+			"height":90
+		},
+		{
+			"id":"8a980e3b63fe5fa7",
+			"type":"text",
+			"text":"普通线",
+			"styleAttributes":{},
+			"x":1120,
+			"y":-50,
+			"width":150,
+			"height":60
+		},
+		{
+			"id":"e2c7e1a123463f6e",
+			"type":"text",
+			"text":"**YooSee** 普通线就是正常爱好者\n但是更偏向于普通玩家而不是深入魔改圈",
+			"styleAttributes":{"border":"invisible"},
+			"x":1074,
+			"y":-140,
+			"width":360,
+			"height":80
+		},
+		{
+			"id":"9cb45432a8e7c19c",
+			"type":"text",
+			"text":"开始",
+			"styleAttributes":{"shape":"pill","textAlign":"center"},
+			"x":20,
+			"y":-10,
+			"width":80,
+			"height":60,
+			"color":"3"
+		},
+		{
+			"id":"23f1cb4af9584781",
+			"type":"text",
+			"text":"熟悉群内环境",
+			"styleAttributes":{},
+			"x":60,
+			"y":222,
+			"width":150,
+			"height":60
 		},
 		{
 			"id":"70a2c80640b2053a",
@@ -105,6 +146,56 @@
 			"y":449,
 			"width":260,
 			"height":97
+		},
+		{
+			"id":"4cf35106855ba559",
+			"type":"text",
+			"text":"全体打算让主角做个魔改试试水",
+			"styleAttributes":{},
+			"x":280,
+			"y":222,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"def42c90ac869370",
+			"type":"text",
+			"text":"**YooSee** 作者线就是成为魔改作者这样\n然后作者线也可以出发一些攻略角色",
+			"styleAttributes":{"border":"invisible"},
+			"x":1074,
+			"y":111,
+			"width":360,
+			"height":60
+		},
+		{
+			"id":"3e5e258a463001e5",
+			"type":"text",
+			"text":"**Yangsy** 自己的剧情自己写，写成啥样都没关系，后面会有人专门负责精修的",
+			"styleAttributes":{"border":"invisible"},
+			"x":970,
+			"y":381,
+			"width":300,
+			"height":111
+		},
+		{
+			"id":"8574c8cc81e767e1",
+			"type":"text",
+			"text":"作者线",
+			"styleAttributes":{},
+			"x":1120,
+			"y":50,
+			"width":150,
+			"height":60
+		},
+		{
+			"id":"ea8ab39ce1934c48",
+			"type":"text",
+			"text":"摆了线",
+			"styleAttributes":{},
+			"x":1580,
+			"y":280,
+			"width":180,
+			"height":60
 		},
 		{
 			"id":"89e2b0413357dcb2",
@@ -145,118 +236,6 @@
 			"y":140,
 			"width":140,
 			"height":60
-		},
-		{
-			"id":"5ba00e0d0dbb6673",
-			"type":"text",
-			"text":"一场战斗",
-			"styleAttributes":{},
-			"x":-110,
-			"y":392,
-			"width":130,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"0bdd3fc66f248ddd",
-			"type":"text",
-			"text":"**Grafrustix** byd瘾上来了\n",
-			"styleAttributes":{"border":"invisible"},
-			"x":-110,
-			"y":452,
-			"width":260,
-			"height":60
-		},
-		{
-			"id":"c5232e4603666417",
-			"type":"text",
-			"text":"**Yangsy** 最终结局和二周目meta线就到时候再说了，这都不是现在的首要事项（",
-			"styleAttributes":{"border":"invisible"},
-			"x":-110,
-			"y":512,
-			"width":260,
-			"height":90
-		},
-		{
-			"id":"4cf35106855ba559",
-			"type":"text",
-			"text":"全体打算让主角做个魔改试试水",
-			"styleAttributes":{},
-			"x":280,
-			"y":222,
-			"width":260,
-			"height":60
-		},
-		{
-			"id":"f7321dfc715287d5",
-			"type":"text",
-			"text":"**YooSee** \n漫展之后就从主线过渡到各个人物线上了\n所以主角是在这里要确定发展关系\n**Yangsy**\n可不可以每一次都进一部分可攻略角色的线（\n别一次漫展世界线就全岔开了（\n**Yoosee** 看情况",
-			"styleAttributes":{"border":"invisible"},
-			"x":674,
-			"y":40,
-			"width":400,
-			"height":202
-		},
-		{
-			"id":"24a284738f161c34",
-			"type":"text",
-			"text":"漫展",
-			"styleAttributes":{},
-			"x":760,
-			"y":10,
-			"width":100,
-			"height":60
-		},
-		{
-			"id":"3a216184caccc485",
-			"type":"text",
-			"text":"**Yangsy** 两次漫展主要用于提供选项以判断正在攻略的角色；决定不了就共通",
-			"styleAttributes":{"border":"invisible"},
-			"x":674,
-			"y":-60,
-			"width":325,
-			"height":60
-		},
-		{
-			"id":"0ac7744546b2c04f",
-			"type":"text",
-			"text":"BE",
-			"styleAttributes":{"border":"dotted"},
-			"x":705,
-			"y":-160,
-			"width":100,
-			"height":60,
-			"color":"1"
-		},
-		{
-			"id":"8a980e3b63fe5fa7",
-			"type":"text",
-			"text":"普通线",
-			"styleAttributes":{},
-			"x":1120,
-			"y":-50,
-			"width":150,
-			"height":60
-		},
-		{
-			"id":"def42c90ac869370",
-			"type":"text",
-			"text":"**YooSee** 作者线就是成为魔改作者这样\n然后作者线也可以出发一些攻略角色",
-			"styleAttributes":{"border":"invisible"},
-			"x":1074,
-			"y":111,
-			"width":360,
-			"height":60
-		},
-		{
-			"id":"e2c7e1a123463f6e",
-			"type":"text",
-			"text":"**YooSee** 普通线就是正常爱好者\n但是更偏向于普通玩家而不是深入魔改圈",
-			"styleAttributes":{"border":"invisible"},
-			"x":1074,
-			"y":-140,
-			"width":360,
-			"height":80
 		},
 		{
 			"id":"bed87a88a0c3013f",
@@ -300,14 +279,34 @@
 			"height":60
 		},
 		{
-			"id":"3e5e258a463001e5",
+			"id":"f7321dfc715287d5",
 			"type":"text",
-			"text":"**Yangsy** 自己的剧情自己写，写成啥样都没关系，后面会有人专门负责精修的",
+			"text":"**YooSee** \n漫展之后就从主线过渡到各个人物线上了\n所以主角是在这里要确定发展关系\n**Yangsy**\n可不可以每一次都进一部分可攻略角色的线（\n别一次漫展世界线就全岔开了（\n**Yoosee** 看情况",
 			"styleAttributes":{"border":"invisible"},
-			"x":970,
-			"y":381,
-			"width":300,
-			"height":111
+			"x":674,
+			"y":40,
+			"width":400,
+			"height":202
+		},
+		{
+			"id":"24a284738f161c34",
+			"type":"text",
+			"text":"漫展",
+			"styleAttributes":{},
+			"x":760,
+			"y":10,
+			"width":100,
+			"height":60
+		},
+		{
+			"id":"3a216184caccc485",
+			"type":"text",
+			"text":"**Yangsy** 两次漫展主要用于提供选项以判断正在攻略的角色；决定不了就共通",
+			"styleAttributes":{"border":"invisible"},
+			"x":674,
+			"y":-60,
+			"width":325,
+			"height":60
 		},
 		{
 			"id":"627e5a04412ede4b",
@@ -330,13 +329,24 @@
 			"height":60
 		},
 		{
-			"id":"8574c8cc81e767e1",
+			"id":"0ac7744546b2c04f",
 			"type":"text",
-			"text":"作者线",
-			"styleAttributes":{},
-			"x":1120,
-			"y":50,
-			"width":150,
+			"text":"BE",
+			"styleAttributes":{"border":"dotted"},
+			"x":685,
+			"y":-200,
+			"width":100,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"598a7f787b40f975",
+			"type":"text",
+			"text":"摆了左撇子",
+			"styleAttributes":{"border":"dashed"},
+			"x":440,
+			"y":-200,
+			"width":140,
 			"height":60
 		}
 	],
